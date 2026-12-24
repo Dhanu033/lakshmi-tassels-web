@@ -20,9 +20,12 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent
 PUBLIC_DIR = BASE_DIR / "public"
-UPLOADS_DIR = PUBLIC_DIR / "uploads"
-DATA_DIR = BASE_DIR / "data"
+IS_VERCEL = bool(os.environ.get("VERCEL"))
+UPLOADS_DIR = Path("/tmp/uploads") if IS_VERCEL else (PUBLIC_DIR / "uploads")
+DATA_DIR = Path("/tmp") if IS_VERCEL else (BASE_DIR / "data")
 DB_PATH = DATA_DIR / "tassels.db"
+
+_DB_READY = False
 
 DEFAULT_ADMIN_USER = "bittu"
 DEFAULT_ADMIN_PASS = "bittu@99"
@@ -49,17 +52,26 @@ def verify_password(password: str, stored_hash: str) -> bool:
     return hmac.compare_digest(actual, expected)
 
 
-def get_db() -> sqlite3.Connection:
+def _connect_db() -> sqlite3.Connection:
     conn = sqlite3.connect(DB_PATH)
     conn.row_factory = sqlite3.Row
     return conn
 
 
+def get_db() -> sqlite3.Connection:
+    if not _DB_READY or not DB_PATH.exists():
+        init_db()
+    return _connect_db()
+
+
 def init_db() -> None:
+    global _DB_READY
+    if _DB_READY and DB_PATH.exists():
+        return
     UPLOADS_DIR.mkdir(parents=True, exist_ok=True)
     DATA_DIR.mkdir(parents=True, exist_ok=True)
 
-    with get_db() as conn:
+    with _connect_db() as conn:
         conn.execute(
             """
             CREATE TABLE IF NOT EXISTS settings (
@@ -158,6 +170,16 @@ def init_db() -> None:
                     1,
                     utc_now_iso(),
                 ),
+                (
+                    "Bridal Silk Thread & Kundan Bangles",
+                    "Bangles",
+                    "Custom Matched to Red & Emerald Pattu Sarees",
+                    "Hand-wrapped pure silk thread bangles embellished with gold kundan stones and pearl borders.",
+                    850,
+                    "/uploads/silk-kundan-bangles.svg",
+                    1,
+                    utc_now_iso(),
+                ),
             ]
             conn.executemany(
                 """
@@ -167,6 +189,7 @@ def init_db() -> None:
                 seed_tassels,
             )
         conn.commit()
+    _DB_READY = True
 
 
 def get_setting(conn: sqlite3.Connection, key: str, default: str = "") -> str:
@@ -642,6 +665,11 @@ class TasselsHandler(BaseHTTPRequestHandler):
                 if not payload:
                     break
                 out_name = f"{uuid.uuid4().hex[:12]}{ext}"
+                if IS_VERCEL:
+                    mime = "image/jpeg" if ext in {".jpg", ".jpeg"} else f"image/{ext.lstrip('.')}"
+                    b64 = base64.b64encode(payload).decode("ascii")
+                    self.send_json(200, {"ok": True, "imageUrl": f"data:{mime};base64,{b64}"})
+                    return
                 (UPLOADS_DIR / out_name).write_bytes(payload)
                 self.send_json(200, {"ok": True, "imageUrl": f"/uploads/{out_name}"})
                 return
