@@ -30,10 +30,9 @@
       <nav class="site-nav" aria-label="Primary">
         <a href="#collection" class="nav-link nav-link--primary" data-nav-category="All">Tassels</a>
         <a href="#collection" class="nav-link" data-nav-category="Bangles">Bangles</a>
-        <a href="#craft" class="nav-link">Craft</a>
-        <button type="button" class="nav-btn nav-btn--admin" id="open-admin-btn" title="Owner Login" aria-label="Owner Login">
+        <button type="button" class="nav-btn nav-btn--admin" id="open-admin-btn" title="Admin Login" aria-label="Admin Login">
           <span aria-hidden="true">&#9881;</span>
-          <span id="admin-btn-label" class="sr-admin-text">Admin</span>
+          <span id="admin-btn-label">Admin</span>
         </button>
       </nav>
     </div>
@@ -190,39 +189,25 @@
 
     <div class="container hero-2d__content">
       <div class="hero-2d__copy">
-        <p class="eyebrow">Lakshmi Tassels &bull; Nandyal</p>
-        <h1 class="hero-2d__title">Pure Red Pattu Saree,<br>Finished with Handcrafted Tassels</h1>
-        <p class="hero-2d__subtitle">
-          Intricate silk kuchus, gold zari knots, and freshwater pearl drops attached directly to your saree pallu—crafted to drape with grace.
-        </p>
-        <div class="hero-2d__actions">
-          <a href="#collection" class="btn-hero-primary">Explore Tassel Collection</a>
-          <a href="#craft" class="btn-hero-ghost">How Ordering Works</a>
+        <h1 class="hero-2d__title">Handcrafted Saree Tassels</h1>
+        <div class="hero-2d__meta-line">
+          <span id="front-store-address">NANDYAL, NGO'S COLONY</span>
+          <span>&bull;</span>
+          <a id="front-whatsapp-link" href="https://wa.me/918330924219" target="_blank" rel="noopener">WhatsApp: 8330924219</a>
         </div>
-        <div class="hero-2d__stats">
-          <div>
-            <strong>Studio Address</strong>
-            <span id="front-store-address">NANDYAL, NGO'S COLONY</span>
-          </div>
-          <div>
-            <strong>WhatsApp Orders</strong>
-            <a id="front-whatsapp-link" href="https://wa.me/918330924219" target="_blank" rel="noopener" style="color:#fde68a;text-decoration:none;font-size:13.5px;font-weight:500;">8330924219</a>
-          </div>
+        <div class="hero-2d__actions">
+          <a href="#collection" class="btn-hero-primary">View Saree Tassels &darr;</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Saree Tassels Attached to Sarees Showcase -->
+  <!-- Saree Tassels & Bangles Photo Showcase -->
   <main id="collection" class="collection-section">
     <div class="container">
       <div class="section-head">
         <div>
-          <p class="eyebrow">Signature Collection</p>
-          <h2 class="section-title">Saree Tassels, Attached &amp; Ready</h2>
-          <p class="section-subtitle">
-            Each kuchu is hand-knotted directly onto silk, tissue, and handloom saree pallus. Select a design to preview its saree pairing and confirm your order directly on WhatsApp.
-          </p>
+          <h2 class="section-title">Our Saree Tassel Works</h2>
         </div>
         <div class="filter-bar" id="category-filters" role="tablist" aria-label="Filter product categories">
           <button type="button" class="filter-pill is-active" data-category="All">All</button>
@@ -240,34 +225,11 @@
     </div>
   </main>
 
-  <!-- Craft & Ordering Guide -->
-  <section id="craft" class="craft-section">
-    <div class="container">
-      <div class="craft-grid">
-        <div class="craft-card">
-          <span class="craft-step">01</span>
-          <h3>Choose Your Tassel</h3>
-          <p>Browse our collection of bridal, temple jhumka, crochet, and zari kuchus photographed attached to silk saree pallus.</p>
-        </div>
-        <div class="craft-card">
-          <span class="craft-step">02</span>
-          <h3>Enter Your Details</h3>
-          <p>Click <strong>Order on WhatsApp</strong> on any design, enter your name, quantity, and saree color notes before sending.</p>
-        </div>
-        <div class="craft-card">
-          <span class="craft-step">03</span>
-          <h3>Direct WhatsApp Confirmation</h3>
-          <p>Your complete order—including your name, design image link, and price—opens directly in WhatsApp to our studio.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
         <img src="/assets/brand-logo.jpg" alt="Lakshmi Tassels Nandyal" class="footer-logo">
-        <span>Lakshmi Tassels &mdash; Nandyal &bull; Handcrafted in India</span>
+        <span>Lakshmi Tassels</span>
       </div>
       <div class="footer-meta">
         <span id="footer-address-meta">NANDYAL, NGO'S COLONY &bull; WhatsApp: 8330924219</span>
@@ -275,7 +237,7 @@
     </div>
   </footer>
 
-  <!-- Mobile Bottom Navigation Bar -->
+  <!-- Mobile Bottom Navigation Bar (Tassels & Bangles only; single Admin login at top) -->
   <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
     <a href="#collection" class="mobile-nav-item mobile-nav-item--primary" data-nav-category="All">
       <span class="mobile-nav-icon">&#10022;</span>
@@ -285,10 +247,6 @@
       <span class="mobile-nav-icon">&#9678;</span>
       <span>Bangles</span>
     </a>
-    <button type="button" class="mobile-nav-item mobile-nav-item--admin" id="mobile-admin-btn" title="Owner Login" aria-label="Owner Login">
-      <span class="mobile-nav-icon">&#9881;</span>
-      <span id="mobile-admin-label" class="mobile-admin-tiny">Login</span>
-    </button>
   </nav>
 
   <!-- Image Zoom Lightbox Modal -->

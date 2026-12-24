@@ -187,12 +187,12 @@ body {
   color: rgba(255, 255, 255, 0.78);
 }
 
-/* Premium 2D Hero: Full-Bleed Flowing Red Pattu Saree (No Box) */
+/* Premium 2D Hero: Compact Flowing Red Pattu Saree Showcase */
 .hero-2d {
   position: relative;
-  min-height: 78vh;
-  margin-top: -68px;
-  padding: 128px 0 84px;
+  min-height: 46vh;
+  margin-top: -64px;
+  padding: 96px 0 42px;
   display: flex;
   align-items: center;
   background: #27231e;
@@ -234,26 +234,35 @@ body {
 }
 
 .hero-2d__title {
-  font-size: clamp(34px, 4.4vw, 56px);
-  font-weight: 300;
-  line-height: 1.08;
+  font-size: clamp(24px, 3vw, 36px);
+  font-weight: 400;
+  line-height: 1.15;
   letter-spacing: -0.02em;
   color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.hero-2d__meta-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--ink-soft);
   margin-bottom: 18px;
 }
 
-.hero-2d__subtitle {
-  font-size: 16.5px;
-  color: var(--ink-soft);
-  max-width: 490px;
-  margin-bottom: 28px;
+.hero-2d__meta-line a {
+  color: #fde68a;
+  text-decoration: none;
+  font-weight: 500;
 }
 
 .hero-2d__actions {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
-  margin-bottom: 34px;
+  margin-bottom: 8px;
 }
 
 .btn-hero-primary {
@@ -347,7 +356,7 @@ body {
 }
 
 .collection-section {
-  padding: 96px 0 80px;
+  padding: 42px 0 64px;
   background:
     radial-gradient(60% 40% at 15% 10%, rgba(232, 238, 222, 0.06) 0%, rgba(232, 238, 222, 0) 70%),
     linear-gradient(180deg, #43473e 0%, #383b34 100%);
@@ -358,25 +367,24 @@ body {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  align-items: flex-end;
-  gap: 28px;
-  margin-bottom: 44px;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
 }
 
 .eyebrow {
-  font-size: 11.5px;
+  font-size: 11px;
   text-transform: uppercase;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.14em;
   color: rgba(232, 238, 222, 0.65);
-  margin-bottom: 10px;
+  margin-bottom: 6px;
 }
 
 .section-title {
-  font-size: clamp(32px, 4vw, 48px);
-  font-weight: 300;
+  font-size: clamp(22px, 2.8vw, 32px);
+  font-weight: 400;
   letter-spacing: -0.02em;
-  line-height: 1.1;
-  margin-bottom: 12px;
+  line-height: 1.15;
 }
 
 .section-subtitle {
@@ -498,41 +506,26 @@ body {
 }
 
 .tassel-card__body {
-  padding: 20px 22px 22px;
+  padding: 14px 16px 16px;
   display: flex;
   flex-direction: column;
   flex: 1;
 }
 
-.tassel-card__pairing {
-  font-size: 11.5px;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--card-label);
-  margin-bottom: 6px;
-}
-
 .tassel-card__title {
-  font-size: 20px;
+  font-size: 16.5px;
   font-weight: 500;
   letter-spacing: -0.015em;
   line-height: 1.25;
-  margin-bottom: 8px;
-}
-
-.tassel-card__desc {
-  font-size: 13.5px;
-  color: #4f5449;
-  margin-bottom: 18px;
-  flex: 1;
+  margin-bottom: 10px;
 }
 
 .tassel-card__footer {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  padding-top: 14px;
+  gap: 10px;
+  padding-top: 10px;
   border-top: 1px solid rgba(35, 38, 31, 0.1);
 }
 
@@ -1215,9 +1208,9 @@ body {
   }
 
   .hero-2d {
-    min-height: 76svh;
-    margin-top: -64px;
-    padding: 104px 0 54px;
+    min-height: 44svh;
+    margin-top: -58px;
+    padding: 84px 0 32px;
     align-items: flex-end;
   }
 
@@ -1423,7 +1416,7 @@ body {
     min-height: 40px;
   }
 
-  /* Mobile Bottom Navigation */
+  /* Mobile Bottom Navigation (Tassels & Bangles only) */
   .mobile-bottom-nav {
     position: fixed;
     bottom: 0;
@@ -1431,8 +1424,8 @@ body {
     right: 0;
     z-index: 45;
     display: grid;
-    grid-template-columns: 1fr 1fr 54px;
-    gap: 6px;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
     padding: 8px 12px calc(8px + env(safe-area-inset-bottom, 0px));
     background: rgba(34, 40, 31, 0.94);
     border-top: 1px solid rgba(255, 255, 255, 0.12);

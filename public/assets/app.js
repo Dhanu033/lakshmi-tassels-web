@@ -166,13 +166,10 @@
           <span class="zoom-chip">&#128269; Zoom</span>
         </div>
         <div class="tassel-card__body">
-          <p class="tassel-card__pairing">${escapeHtml(item.sareePairing)}</p>
           <h3 class="tassel-card__title">${escapeHtml(item.name)}</h3>
-          <p class="tassel-card__desc">${escapeHtml(item.description)}</p>
           <div class="tassel-card__footer">
             <div class="tassel-card__price">
               ${formatInr(item.price)}
-              <span>per saree pallu</span>
             </div>
             <button type="button" class="btn-order" data-order-id="${item.id}">
               Order on WhatsApp
@@ -401,9 +398,7 @@
 
   // ── 5. Admin Authentication & Dashboard ─────────────────────────────────
   const openAdminBtn = document.getElementById("open-admin-btn");
-  const mobileAdminBtn = document.getElementById("mobile-admin-btn");
   const adminBtnLabel = document.getElementById("admin-btn-label");
-  const mobileAdminLabel = document.getElementById("mobile-admin-label");
   const adminLoginView = document.getElementById("admin-login-view");
   const adminDashboardView = document.getElementById("admin-dashboard-view");
   const addTasselForm = document.getElementById("add-tassel-form");
@@ -411,7 +406,6 @@
 
   function syncAdminLabels() {
     if (adminBtnLabel) adminBtnLabel.textContent = state.isAdmin ? "Studio" : "Admin";
-    if (mobileAdminLabel) mobileAdminLabel.textContent = state.isAdmin ? "Studio" : "Login";
   }
 
   async function checkAdminSession() {
@@ -436,7 +430,6 @@
   }
 
   openAdminBtn?.addEventListener("click", handleOpenAdmin);
-  mobileAdminBtn?.addEventListener("click", handleOpenAdmin);
 
   toggleAddTasselBtn?.addEventListener("click", () => {
     const collapsed = addTasselForm.classList.toggle("is-mobile-collapsed");
