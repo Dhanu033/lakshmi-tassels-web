@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2e332b"/>
+      <stop offset="100%" stop-color="#1d211b"/>
+    </linearGradient>
+    <linearGradient id="bangleRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dc2626"/>
+      <stop offset="50%" stop-color="#8b0018"/>
+      <stop offset="100%" stop-color="#4c0519"/>
+    </linearGradient>
+    <linearGradient id="bangleGreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2d6a4f"/>
+      <stop offset="50%" stop-color="#1b4332"/>
+      <stop offset="100%" stop-color="#0f291e"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b8860b"/>
+      <stop offset="50%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#d4af37"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="640" fill="url(#bg)"/>
+  <ellipse cx="400" cy="485" rx="220" ry="30" fill="#0d0f0b" opacity="0.6"/>
+  <!-- Silk Thread & Kundan Bangle Stack -->
+  <g transform="translate(0, -10)">
+    <ellipse cx="340" cy="310" rx="145" ry="150" fill="none" stroke="url(#bangleGreen)" stroke-width="26"/>
+    <ellipse cx="340" cy="310" rx="145" ry="150" fill="none" stroke="url(#gold)" stroke-width="4" stroke-dasharray="10 14"/>
+    <ellipse cx="410" cy="300" rx="150" ry="154" fill="none" stroke="url(#bangleRed)" stroke-width="32"/>
+    <ellipse cx="410" cy="300" rx="150" ry="154" fill="none" stroke="url(#gold)" stroke-width="5"/>
+    <ellipse cx="470" cy="315" rx="135" ry="140" fill="none" stroke="url(#gold)" stroke-width="14"/>
+    <circle cx="410" cy="146" r="10" fill="#fff7d6" stroke="#d4af37" stroke-width="3"/>
+    <circle cx="515" cy="195" r="10" fill="#fff7d6" stroke="#d4af37" stroke-width="3"/>
+    <circle cx="558" cy="300" r="10" fill="#fff7d6" stroke="#d4af37" stroke-width="3"/>
+    <circle cx="515" cy="405" r="10" fill="#fff7d6" stroke="#d4af37" stroke-width="3"/>
+    <circle cx="410" cy="454" r="10" fill="#fff7d6" stroke="#d4af37" stroke-width="3"/>
+  </g>
+  <text x="400" y="578" text-anchor="middle" font-family="Lexend, sans-serif" font-size="18" letter-spacing="2" fill="#e8eee0" opacity="0.9">SILK THREAD &amp; KUNDAN BANGLES</text>
+  <text x="400" y="604" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12" letter-spacing="3" fill="#d4af37" opacity="0.85">HANDCRAFTED BRIDAL SET</text>
+</svg>

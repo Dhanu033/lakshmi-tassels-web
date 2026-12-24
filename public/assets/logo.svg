@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <!-- Warm Ivory Parchment Background -->
+    <radialGradient id="ivoryBg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FCFBF4"/>
+      <stop offset="65%" stop-color="#F4EFE1"/>
+      <stop offset="100%" stop-color="#E7DEC8"/>
+    </radialGradient>
+
+    <!-- Subtle Cotton Paper Texture -->
+    <filter id="cottonGrain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="3" result="noise"/>
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.04 0" in="noise"/>
+      <feComposite operator="in" in2="SourceGraphic"/>
+    </filter>
+
+    <!-- Burnished Antique Gold -->
+    <linearGradient id="burnishedGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C9A23F"/>
+      <stop offset="30%" stop-color="#F1D67A"/>
+      <stop offset="55%" stop-color="#A67C1E"/>
+      <stop offset="80%" stop-color="#DFBC57"/>
+      <stop offset="100%" stop-color="#8A6310"/>
+    </linearGradient>
+
+    <!-- Deep Peacock Emerald Silk -->
+    <linearGradient id="emeraldSilk" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#135D4B"/>
+      <stop offset="50%" stop-color="#0B4235"/>
+      <stop offset="100%" stop-color="#062B22"/>
+    </linearGradient>
+
+    <!-- Gold Jhumka Gradient -->
+    <linearGradient id="jhumkaGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9A6F12"/>
+      <stop offset="40%" stop-color="#F3D97D"/>
+      <stop offset="100%" stop-color="#B0841A"/>
+    </linearGradient>
+
+    <!-- Pearl Accent -->
+    <radialGradient id="ivoryPearl" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#F4ECD8"/>
+      <stop offset="100%" stop-color="#D0BE9B"/>
+    </radialGradient>
+
+    <filter id="emblemShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#062B22" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="800" fill="url(#ivoryBg)"/>
+  <rect width="800" height="800" fill="#8D8266" filter="url(#cottonGrain)" opacity="0.45"/>
+
+  <!-- Ornate Temple Arch Outer Border -->
+  <rect x="36" y="36" width="728" height="728" rx="364" fill="none" stroke="url(#burnishedGold)" stroke-width="2.2" opacity="0.75"/>
+  <rect x="48" y="48" width="704" height="704" rx="352" fill="none" stroke="#0B4235" stroke-width="1" stroke-dasharray="3 6" opacity="0.5"/>
+
+  <!-- Top & Bottom Ornamental Crowns on the Circular Frame -->
+  <g transform="translate(400, 48)" fill="url(#burnishedGold)">
+    <path d="M0,-16 C6,-6 12,0 0,8 C-12,0 -6,-6 0,-16 Z"/>
+    <circle cx="-18" cy="0" r="2.5"/>
+    <circle cx="18" cy="0" r="2.5"/>
+  </g>
+  <g transform="translate(400, 752)" fill="url(#burnishedGold)">
+    <path d="M0,16 C6,6 12,0 0,-8 C-12,0 -6,6 0,16 Z"/>
+    <circle cx="-18" cy="0" r="2.5"/>
+    <circle cx="18" cy="0" r="2.5"/>
+  </g>
+
+  <!-- Central Botanical & Temple Arch Emblem -->
+  <g transform="translate(400, 268)" filter="url(#emblemShadow)">
+    <!-- Temple Gopuram-Inspired Pointed Arch -->
+    <path d="M-138,72 C-146,-26 -96,-116 0,-142 C96,-116 146,-26 138,72" fill="#FDFCF7" fill-opacity="0.75" stroke="url(#burnishedGold)" stroke-width="2.5"/>
+    <path d="M-126,66 C-132,-20 -86,-102 0,-126 C86,-102 132,-20 126,66" fill="none" stroke="#0B4235" stroke-width="1.2" stroke-dasharray="3 4"/>
+
+    <!-- Woven Silk Pallu Bar inside the Arch -->
+    <path d="M-96,-48 Q0,-86 96,-48 L90,-34 Q0,-70 -90,-34 Z" fill="url(#emeraldSilk)" stroke="url(#burnishedGold)" stroke-width="1.8"/>
+
+    <!-- Top Kalash / Lotus Finial -->
+    <g transform="translate(0, -142)">
+      <path d="M0,-22 C8,-12 10,-2 0,6 C-10,-2 -8,-12 0,-22 Z" fill="url(#emeraldSilk)" stroke="url(#burnishedGold)" stroke-width="1.5"/>
+      <circle cx="0" cy="-25" r="3" fill="url(#burnishedGold)"/>
+    </g>
+
+    <!-- 3 Lush Artisanal Saree Kuchu Tassels (Classic Trio) -->
+    <!-- Left Tassel -->
+    <g transform="translate(-62, -32)">
+      <line x1="0" y1="-12" x2="0" y2="4" stroke="url(#burnishedGold)" stroke-width="2"/>
+      <circle cx="0" cy="6" r="4.2" fill="url(#ivoryPearl)" stroke="url(#burnishedGold)" stroke-width="1"/>
+      <path d="M-11,22 C-11,12 -6,8 0,8 C6,8 11,12 11,22 Z" fill="url(#jhumkaGold)" stroke="#062B22" stroke-width="0.8"/>
+      <rect x="-10" y="22" width="20" height="5" rx="2" fill="url(#emeraldSilk)" stroke="url(#burnishedGold)" stroke-width="0.9"/>
+      <g stroke="#0B4235" stroke-width="1.6" stroke-linecap="round">
+        <path d="M-8,27 Q-12,62 -14,96"/>
+        <path d="M-4,27 Q-6,64 -7,100"/>
+        <path d="M0,27 Q0,65 0,102"/>
+        <path d="M4,27 Q6,64 7,100"/>
+        <path d="M8,27 Q12,62 14,96"/>
+      </g>
+      <g stroke="url(#burnishedGold)" stroke-width="1" stroke-linecap="round" opacity="0.8">
+        <path d="M-6,27 Q-8,62 -10,98"/>
+        <path d="M-2,27 Q-3,64 -3,101"/>
+        <path d="M2,27 Q3,64 3,101"/>
+        <path d="M6,27 Q8,62 10,98"/>
+      </g>
+    </g>
+
+    <!-- Center Royal Tassel -->
+    <g transform="translate(0, -48)">
+      <line x1="0" y1="-14" x2="0" y2="6" stroke="url(#burnishedGold)" stroke-width="2.5"/>
+      <circle cx="0" cy="8" r="5.2" fill="url(#ivoryPearl)" stroke="url(#burnishedGold)" stroke-width="1.2"/>
+      <circle cx="0" cy="18" r="3.4" fill="url(#burnishedGold)"/>
+      <path d="M-15,36 C-15,24 -8,18 0,18 C8,18 15,24 15,36 Z" fill="url(#jhumkaGold)" stroke="#062B22" stroke-width="1"/>
+      <rect x="-13" y="36" width="26" height="6" rx="2.5" fill="url(#emeraldSilk)" stroke="url(#burnishedGold)" stroke-width="1"/>
+      <circle cx="-6" cy="39" r="1.4" fill="url(#ivoryPearl)"/>
+      <circle cx="0" cy="39" r="1.4" fill="url(#ivoryPearl)"/>
+      <circle cx="6" cy="39" r="1.4" fill="url(#ivoryPearl)"/>
+      <g stroke="#0B4235" stroke-width="1.7" stroke-linecap="round">
+        <path d="M-11,42 Q-16,84 -18,128"/>
+        <path d="M-7,42 Q-10,86 -11,133"/>
+        <path d="M-3,42 Q-4,88 -5,136"/>
+        <path d="M0,42 Q0,90 0,138"/>
+        <path d="M3,42 Q4,88 5,136"/>
+        <path d="M7,42 Q10,86 11,133"/>
+        <path d="M11,42 Q16,84 18,128"/>
+      </g>
+      <g stroke="url(#burnishedGold)" stroke-width="1.1" stroke-linecap="round" opacity="0.85">
+        <path d="M-9,42 Q-13,84 -15,130"/>
+        <path d="M-5,42 Q-7,87 -8,135"/>
+        <path d="M-1.5,42 Q-2,89 -2.5,137"/>
+        <path d="M1.5,42 Q2,89 2.5,137"/>
+        <path d="M5,42 Q7,87 8,135"/>
+        <path d="M9,42 Q13,84 15,130"/>
+      </g>
+    </g>
+
+    <!-- Right Tassel -->
+    <g transform="translate(62, -32)">
+      <line x1="0" y1="-12" x2="0" y2="4" stroke="url(#burnishedGold)" stroke-width="2"/>
+      <circle cx="0" cy="6" r="4.2" fill="url(#ivoryPearl)" stroke="url(#burnishedGold)" stroke-width="1"/>
+      <path d="M-11,22 C-11,12 -6,8 0,8 C6,8 11,12 11,22 Z" fill="url(#jhumkaGold)" stroke="#062B22" stroke-width="0.8"/>
+      <rect x="-10" y="22" width="20" height="5" rx="2" fill="url(#emeraldSilk)" stroke="url(#burnishedGold)" stroke-width="0.9"/>
+      <g stroke="#0B4235" stroke-width="1.6" stroke-linecap="round">
+        <path d="M-8,27 Q-12,62 -14,96"/>
+        <path d="M-4,27 Q-6,64 -7,100"/>
+        <path d="M0,27 Q0,65 0,102"/>
+        <path d="M4,27 Q6,64 7,100"/>
+        <path d="M8,27 Q12,62 14,96"/>
+      </g>
+      <g stroke="url(#burnishedGold)" stroke-width="1" stroke-linecap="round" opacity="0.8">
+        <path d="M-6,27 Q-8,62 -10,98"/>
+        <path d="M-2,27 Q-3,64 -3,101"/>
+        <path d="M2,27 Q3,64 3,101"/>
+        <path d="M6,27 Q8,62 10,98"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Subtitle -->
+  <text x="400" y="458" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13" letter-spacing="5" fill="#8A6310" font-style="italic">
+    BESPOKE HANDMADE SAREE KUCHU
+  </text>
+
+  <!-- Main Brand Name -->
+  <text x="400" y="532" text-anchor="middle" font-family="'Palatino Linotype', 'Book Antiqua', Georgia, serif" font-size="64" font-weight="700" letter-spacing="2" fill="url(#emeraldSilk)" filter="url(#emblemShadow)">
+    Lakshmi Tassels
+  </text>
+  <text x="400" y="532" text-anchor="middle" font-family="'Palatino Linotype', 'Book Antiqua', Georgia, serif" font-size="64" font-weight="700" letter-spacing="2" fill="none" stroke="url(#burnishedGold)" stroke-width="0.7" opacity="0.75">
+    Lakshmi Tassels
+  </text>
+
+  <!-- Ornamental Divider -->
+  <g transform="translate(400, 574)">
+    <line x1="-175" y1="0" x2="-22" y2="0" stroke="url(#burnishedGold)" stroke-width="1.5"/>
+    <line x1="22" y1="0" x2="175" y2="0" stroke="url(#burnishedGold)" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="5.5" fill="url(#emeraldSilk)" stroke="url(#burnishedGold)" stroke-width="1.4"/>
+    <circle cx="-16" cy="0" r="2" fill="url(#burnishedGold)"/>
+    <circle cx="16" cy="0" r="2" fill="url(#burnishedGold)"/>
+  </g>
+
+  <!-- Location at Bottom -->
+  <text x="400" y="630" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-weight="600" letter-spacing="12" fill="#062B22">
+    NANDYAL
+  </text>
+
+  <!-- Heritage Footer -->
+  <text x="400" y="672" text-anchor="middle" font-family="Georgia, serif" font-size="11" letter-spacing="3.5" fill="#8A6310" opacity="0.85">
+    ARTISANAL SILK THREAD &amp; BEAD CRAFT
+  </text>
+</svg>
